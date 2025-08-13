@@ -1,0 +1,8 @@
+inforiver/.terraform.lock.hcl
+inforiver/.terraform/providers/registry.terraform.io/hashicorp/azurerm/4.35.0/linux_amd64/terraform-provider-azurerm_v4.35.0_x5
+inforiver/.terraform
+inforiver/terraform.tfstate
+inforiver/terraform.backup
+inforiver/terraform.tfstate.lock.info
+inforiver/values.tfvars
+inforiver/terraform.tfstate.*
